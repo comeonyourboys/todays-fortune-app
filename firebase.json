@@ -218,6 +218,66 @@
         "type": 301
       },
       {
+        "source": "/zodiac/aries/2026-11",
+        "destination": "/zodiac/aries",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/taurus/2026-11",
+        "destination": "/zodiac/taurus",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/gemini/2026-11",
+        "destination": "/zodiac/gemini",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/cancer/2026-11",
+        "destination": "/zodiac/cancer",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/leo/2026-11",
+        "destination": "/zodiac/leo",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/virgo/2026-11",
+        "destination": "/zodiac/virgo",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/libra/2026-11",
+        "destination": "/zodiac/libra",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/scorpio/2026-11",
+        "destination": "/zodiac/scorpio",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/sagittarius/2026-11",
+        "destination": "/zodiac/sagittarius",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/capricorn/2026-11",
+        "destination": "/zodiac/capricorn",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/aquarius/2026-11",
+        "destination": "/zodiac/aquarius",
+        "type": 301
+      },
+      {
+        "source": "/zodiac/pisces/2026-11",
+        "destination": "/zodiac/pisces",
+        "type": 301
+      },
+      {
         "source": "/compatibility/aries-aries",
         "destination": "/compatibility/aries#aries",
         "type": 301
