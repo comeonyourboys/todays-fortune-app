@@ -1702,8 +1702,14 @@ if (removed.length) console.log(`  예전 산출물 ${removed.length}개 정리 
 // vercel.json redirects — 빌드가 매번 다시 쓴다(직접 고치지 말 것)
 //  1) 지난달 월별 페이지 /zodiac/<sign>/<YYYY-MM> → /zodiac/<sign>  (data/fortune-YYYY-MM.json 이 있는 지난달 전부)
 //  2) 예전 궁합 상세 /compatibility/<a>-<b>, /compatibility/<b>-<a> → /compatibility/<a>#<b>
+//  0) 맨 앞: 예전 주소(todays-fortune-app.vercel.app)로 들어오면 같은 경로의 새 주소로 301.
+//     지금 서비스는 Firebase(todays-fortune.comeonyourboyz.app)이고 Vercel 은 예전 주소만 남아 있다.
+//     구글 서치 콘솔 주소 변경(이전 신고)은 이 301 이 있어야 된다. 1년 이상 유지할 것(2027-12 까지).
 const signAlt = ORDER.join('|');
+const OLD_HOST = 'todays-fortune-app.vercel.app';
+const NEW_ORIGIN = 'https://todays-fortune.comeonyourboyz.app';
 const redirects = [
+  { source: '/:path*', has: [{ type: 'host', value: OLD_HOST }], destination: `${NEW_ORIGIN}/:path*`, statusCode: 301 },
   ...pastMonths.map((ym) => ({ source: `/zodiac/:sign(${signAlt})/${ym}`, destination: '/zodiac/:sign', statusCode: 301 })),
   ...ORDER.flatMap((a) => ORDER.map((b) => ({ source: `/compatibility/${a}-${b}`, destination: `/compatibility/${a}#${b}`, statusCode: 301 }))),
 ];
