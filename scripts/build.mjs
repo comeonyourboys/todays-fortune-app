@@ -1709,6 +1709,7 @@ const signAlt = ORDER.join('|');
 const OLD_HOST = 'todays-fortune-app.vercel.app';
 const NEW_ORIGIN = 'https://todays-fortune.comeonyourboyz.app';
 const redirects = [
+  { source: '/', has: [{ type: 'host', value: OLD_HOST }], destination: `${NEW_ORIGIN}/`, statusCode: 301 }, // 첫 화면은 /:path* 에 안 걸려 따로 둔다
   { source: '/:path*', has: [{ type: 'host', value: OLD_HOST }], destination: `${NEW_ORIGIN}/:path*`, statusCode: 301 },
   ...pastMonths.map((ym) => ({ source: `/zodiac/:sign(${signAlt})/${ym}`, destination: '/zodiac/:sign', statusCode: 301 })),
   ...ORDER.flatMap((a) => ORDER.map((b) => ({ source: `/compatibility/${a}-${b}`, destination: `/compatibility/${a}#${b}`, statusCode: 301 }))),
