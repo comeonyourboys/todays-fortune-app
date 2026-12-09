@@ -26,17 +26,6 @@
   ],
   "redirects": [
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "todays-fortune-app.vercel.app"
-        }
-      ],
-      "destination": "https://todays-fortune.comeonyourboyz.app/",
-      "statusCode": 301
-    },
-    {
       "source": "/:path*",
       "has": [
         {
