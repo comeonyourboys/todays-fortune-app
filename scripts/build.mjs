@@ -159,6 +159,9 @@ const TOOLS = [
   ['선물 룰렛', 'https://giftwheel.comeonyourboyz.app'],
   ['My Korean Name', 'https://mykoreanname.comeonyourboyz.app'],
   ['Tangerine 10', 'https://tangerin10.comeonyourboyz.app'],
+  ['분실물 찾아줘', 'https://lostfound.comeonyourboyz.app'],
+  ['온라인 찜질방', 'https://sauna.comeonyourboyz.app'],
+  ['comeonyourboyz 홈', 'https://comeonyourboyz.app'],
 ];
 const NAV = [['home', '/', '별자리 12'], ...(curYear ? [['year', yearHubUrl(curYear), `${curYear.y} 운세`]] : []), ['compat', '/compatibility', '궁합'], ['calc', '/zodiac-calculator', '계산기'], ['guide', '/guide', '기초'], ['about', '/about', '소개']];
 const TODAY_KO = `${Y}년 ${M}월 ${D}일 ${WD[new Date(Date.UTC(Y, M - 1, D)).getUTCDay()]}요일`;
