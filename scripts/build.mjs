@@ -20,7 +20,7 @@ const SITE = {
   desc: '12별자리 오늘의 운세와 이달의 운세, 별자리 궁합 78가지, 생일로 찾는 별자리 계산기를 한곳에서 확인하세요.',
   ogImage: 'https://todays-fortune.comeonyourboyz.app/og-image.png?v=2',
   // 카카오 애드핏 — 2026-08 에 이 사이트 매체로 등록해 둔 기존 광고 단위
-  adfit: { bottom: 'DAN-XKdPIuDkSo3uxN1l', side: ['DAN-PJDk9Ix8QSZwmho2', 'DAN-oPwQwRMLYEcXD02F'] },
+  adfit: { bottom: 'DAN-vkwhwpTs4RqX9BNm', side: ['DAN-B6EsKUSHISUw9M6G', 'DAN-06Xy74VxlRpTbHIr'] },
   gsv: ['1f373KtNH3atCzIil1snRuWtDwrzIfDYspZs5GWiRT4', 'WjzFs7iu4kDSzcJKM5QyAqGDAqx9J1P0uj-Ry4z1_NU'], // Search Console 인증 토큰(계정별). 어느 계정으로도 인증되게 모두 둔다
 };
 
