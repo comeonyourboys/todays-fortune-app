@@ -1,0 +1,95 @@
+{
+ "_comment": "2027년 2월 운세 데이터를 작성할 때 반영한 일정만 적는다. 출처가 확인된 항목만 넣는다.",
+ "month": "2027-02",
+ "events": [
+  {
+   "date": "2027-02-04",
+   "name": "입춘",
+   "desc": "24절기의 첫 번째 절기로, 태양 황경이 315°가 되는 때입니다. 계산값 기준 10시 46분이며, 띠가 바뀌는 기준으로 보기도 합니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "name": "설 연휴 시작",
+   "desc": "설날 전날로, 설 연휴(2월 6일~8일)의 첫날입니다.",
+   "sources": [
+    {
+     "label": "위키백과 — 대한민국의 공휴일",
+     "url": "https://ko.wikipedia.org/wiki/대한민국의_공휴일"
+    },
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "name": "설날",
+   "desc": "음력 1월 1일로, 대한민국의 공휴일입니다. 2027년 설날은 일요일입니다.",
+   "sources": [
+    {
+     "label": "위키백과 — 대한민국의 공휴일",
+     "url": "https://ko.wikipedia.org/wiki/대한민국의_공휴일"
+    },
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "name": "설 연휴 마지막 날",
+   "desc": "설날 다음 날로, 설 연휴의 마지막 날입니다.",
+   "sources": [
+    {
+     "label": "위키백과 — 대한민국의 공휴일",
+     "url": "https://ko.wikipedia.org/wiki/대한민국의_공휴일"
+    },
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "name": "대체공휴일",
+   "desc": "설 연휴가 일요일과 겹쳐 연휴 다음 첫 평일이 대체공휴일이 됩니다.",
+   "sources": [
+    {
+     "label": "위키백과 — 대한민국의 공휴일",
+     "url": "https://ko.wikipedia.org/wiki/대한민국의_공휴일"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "name": "우수",
+   "desc": "24절기의 두 번째 절기로, 태양 황경이 330°가 되는 때입니다. 계산값 기준 6시 34분이며, 서양 점성술에서 물고기자리가 시작되는 지점과 같습니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "name": "정월대보름",
+   "desc": "음력 1월 15일로, 한 해의 첫 보름달이 뜨는 날입니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  }
+ ]
+}

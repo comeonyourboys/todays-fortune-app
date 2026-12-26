@@ -1,0 +1,39 @@
+{
+ "_comment": "2027년 3월 운세 데이터를 작성할 때 반영한 일정만 적는다. 출처가 확인된 항목만 넣는다.",
+ "month": "2027-03",
+ "events": [
+  {
+   "date": "2027-03-01",
+   "name": "삼일절",
+   "desc": "1919년 3·1 운동을 기념하는 국경일이자 공휴일입니다. 2027년은 월요일입니다.",
+   "sources": [
+    {
+     "label": "위키백과 — 대한민국의 공휴일",
+     "url": "https://ko.wikipedia.org/wiki/대한민국의_공휴일"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "name": "경칩",
+   "desc": "24절기의 세 번째 절기로, 태양 황경이 345°가 되는 때입니다. 계산값 기준 4시 39분입니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "name": "춘분",
+   "desc": "24절기의 네 번째 절기로, 태양 황경이 0°가 되는 때입니다. 계산값 기준 5시 25분이며, 서양 점성술에서 양자리가 시작되는 지점과 같습니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  }
+ ]
+}
