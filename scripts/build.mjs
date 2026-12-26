@@ -167,7 +167,7 @@ const NAV = [['home', '/', '별자리 12'], ...(curYear ? [['year', yearHubUrl(c
 const TODAY_KO = `${Y}년 ${M}월 ${D}일 ${WD[new Date(Date.UTC(Y, M - 1, D)).getUTCDay()]}요일`;
 
 // rail: 본문 오른쪽 세로 단(넓은 화면 광고 자리). 홈처럼 자체 배치가 있으면 false
-function layout({ title, desc, path, body, ld = [], extraHead = '', extraScript = '', robots = 'index, follow', nav = '', rail = true, ads = true }) {
+function layout({ title, desc, path, body, ld = [], extraHead = '', extraScript = '', robots = 'index, follow', nav = '', rail = true, ads = true, adsense = ads /* 애드핏은 두고 애드센스만 끌 때 false */ }) {
   return `<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -184,7 +184,7 @@ function layout({ title, desc, path, body, ld = [], extraHead = '', extraScript 
 ${SITE.gsv.map((t) => `<meta name="google-site-verification" content="${t}">`).join('\n')}
 <meta name="google-adsense-account" content="ca-pub-5479403345572412">
 <meta name="naver-site-verification" content="71b27dbf489a7eab0a0e44cb180cd1fc70b8342b">
-${ads ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5479403345572412" crossorigin="anonymous"></script>\n` : ''}<meta name="theme-color" content="#0E1828">
+${adsense ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5479403345572412" crossorigin="anonymous"></script>\n` : ''}<meta name="theme-color" content="#0E1828">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="${path === '/' ? 'website' : 'article'}">
 <meta property="og:site_name" content="${SITE.name}">
@@ -823,7 +823,7 @@ function pageContact() {
 </article>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: '문의하기', url: SITE.url + '/contact', inLanguage: 'ko', description: `${SITE.name} 운영자에게 오류 제보나 문의를 보내는 방법` },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '홈', item: SITE.url + '/' }, { '@type': 'ListItem', position: 2, name: '문의하기', item: SITE.url + '/contact' }] }];
-  return layout({ title: `문의하기`, desc: `${SITE.name} 운영자에게 오류 제보나 문의를 보내는 방법입니다. 운세 오탈자나 화면 문제를 알려주시면 확인 후 고치겠습니다.`, path: '/contact', body, ld });
+  return layout({ title: `문의하기`, desc: `${SITE.name} 운영자에게 오류 제보나 문의를 보내는 방법입니다. 운세 오탈자나 화면 문제를 알려주시면 확인 후 고치겠습니다.`, path: '/contact', body, ld, adsense: false });
 }
 
 // ---------- 공통 도우미 (새 페이지) ----------
