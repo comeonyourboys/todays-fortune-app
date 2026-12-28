@@ -1,0 +1,28 @@
+{
+ "_comment": "2027년 4월 운세 데이터를 작성할 때 반영한 일정만 적는다. 출처가 확인된 항목만 넣는다.",
+ "month": "2027-04",
+ "events": [
+  {
+   "date": "2027-04-05",
+   "name": "청명",
+   "desc": "24절기의 다섯 번째 절기로, 태양 황경이 15°가 되는 때입니다. 계산값 기준 9시 17분입니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-20",
+   "name": "곡우",
+   "desc": "24절기의 여섯 번째 절기로, 태양 황경이 30°가 되는 때입니다. 계산값 기준 16시 17분이며, 서양 점성술에서 황소자리가 시작되는 지점과 같습니다.",
+   "sources": [
+    {
+     "label": "astronomy-engine 2.1.19 계산값 (이 사이트 data/sun-ingress-calc.json·ipchun-calc.json, tools/sun-ingress)",
+     "url": "https://github.com/cosinekitty/astronomy"
+    }
+   ]
+  }
+ ]
+}
